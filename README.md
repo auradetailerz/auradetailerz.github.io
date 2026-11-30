@@ -17,8 +17,7 @@ Live: https://auradetailerz.github.io/
 ├── fonts/              # Self-hosted fonts (SIL OFL, see fonts/LICENSE.txt)
 ├── favicon.ico, icon.svg, icon.png, icon-512.png, apple-touch-icon.png
 ├── site.webmanifest
-├── robots.txt, sitemap.xml
-└── .editorconfig, .gitattributes, .gitignore
+└── robots.txt, sitemap.xml
 ```
 
 ## Notes
