@@ -2,7 +2,7 @@
 
 Website for **Aura Detailerz** — car & bike detailing studio at Pukayilathoppu, Korani, Thiruvananthapuram.
 
-Live: https://machinisthands.github.io/auradetailerz/
+Live: https://auradetailerz.github.io/
 
 ## Structure (HTML5 Boilerplate layout)
 
@@ -27,4 +27,4 @@ Live: https://machinisthands.github.io/auradetailerz/
 - A strict Content-Security-Policy is set in `index.html`; keep CSS in `css/` and JS in `js/` (inline `<style>`, `<script>` or `style=""` will be blocked).
 - Structured data (LocalBusiness + FAQ) is in the JSON-LD block in `index.html` — keep the FAQ text there in sync with the FAQ section.
 - Update `sitemap.xml` `<lastmod>` when the content changes.
-- On a GitHub *project* page (`/auradetailerz/`) search engines only read `robots.txt` from the domain root, so submit `sitemap.xml` in Google Search Console. Both files take full effect if the site moves to its own domain.
+- The site is served from the domain root (`https://auradetailerz.github.io/`), so `robots.txt` and `sitemap.xml` are read by search engines directly; also submit `sitemap.xml` in Google Search Console.

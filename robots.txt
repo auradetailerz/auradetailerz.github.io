@@ -4,4 +4,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://auradetailerz.github.io/auradetailerz/sitemap.xml
+Sitemap: https://auradetailerz.github.io/sitemap.xml
