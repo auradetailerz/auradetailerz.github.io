@@ -179,6 +179,8 @@ a.g:hover img{transform:scale(1.05)}
 .location{display:grid;grid-template-columns:1fr 1.3fr;gap:24px;padding-top:0!important}
 .loc-card{border:1px solid var(--line);border-radius:24px;padding:32px;background:var(--surface);color:var(--muted)}
 .location h2{font-size:24px;color:var(--text);margin:14px 0}
+.loc-card .hours{margin-top:16px;line-height:1.7}
+.loc-card .hours b{color:var(--text);font-weight:600}
 .loc-card .btn{margin-top:24px}
 .map{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;min-height:340px;border-radius:24px;border:1px solid var(--line);text-decoration:none;
   background:radial-gradient(circle at 50% 42%,rgba(212,175,90,.18),transparent 45%),linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(28deg,transparent 46%,rgba(255,255,255,.07) 46.5% 49%,transparent 49.5%),#111214;transition:border-color .25s}
