@@ -48,8 +48,6 @@ main>section:nth-of-type(n+2){content-visibility:auto;contain-intrinsic-size:aut
 .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
 .btn-wa{background:var(--wa);color:#0B0B0C}
 .btn-wa:hover{filter:brightness(1.07);transform:translateY(-2px)}
-.btn-fb{background:#1877F2;color:#fff}
-.btn-fb:hover{background:#2D88FF;transform:translateY(-2px)}
 .btn-dark{background:#111;color:var(--gold)}
 .btn-dark:hover{transform:translateY(-2px)}
 
