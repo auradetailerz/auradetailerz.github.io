@@ -48,6 +48,8 @@ main>section:nth-of-type(n+2){content-visibility:auto;contain-intrinsic-size:aut
 .btn-outline:hover{border-color:var(--gold);color:var(--gold)}
 .btn-wa{background:var(--wa);color:#0B0B0C}
 .btn-wa:hover{filter:brightness(1.07);transform:translateY(-2px)}
+.btn-fb{background:#1877F2;color:#fff}
+.btn-fb:hover{background:#2D88FF;transform:translateY(-2px)}
 .btn-dark{background:#111;color:var(--gold)}
 .btn-dark:hover{transform:translateY(-2px)}
 
@@ -150,6 +152,7 @@ a.g:hover img{transform:scale(1.05)}
 .reel figcaption small{display:block;font:400 13px var(--body);color:var(--muted)}
 .ig-strip{margin-top:40px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:26px 30px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(120deg,#1a1410,#141416 60%);color:var(--muted)}
 .ig-strip strong{display:block;font:700 22px var(--head);color:var(--text)}
+.ig-strip .social{display:flex;flex-wrap:wrap;gap:12px}
 
 /* Booking */
 .book{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
@@ -262,6 +265,8 @@ a.g:hover img{transform:scale(1.05)}
   .feats li,.steps li{padding:18px}
   .steps li::before{margin-bottom:10px;font-size:36px}
   .ig-strip{margin-top:24px;padding:20px}
+  .ig-strip .social{width:100%}
+  .ig-strip .social .btn{flex:1 1 0}
   .book{gap:24px}
   .contacts{margin-top:18px;gap:10px}
   .book form{gap:14px}
